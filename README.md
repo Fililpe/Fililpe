@@ -49,7 +49,7 @@ flowchart LR
 </picture></a>
 <a href="https://github.com/Fililpe/Terraform"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-Terraform-dark.svg">
-  <img src="assets/card-Terraform-light.svg" alt="Terraform: estudo de infraestrutura como código para AWS e GCP" width="400">
+  <img src="assets/card-Terraform-light.svg" alt="Terraform: exercícios de curso com um bucket S3 criado na AWS e um bucket no GCP só em código" width="400">
 </picture></a>
 <a href="https://github.com/Fililpe/cifrario"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-cifrario-dark.svg">
@@ -78,7 +78,6 @@ flowchart LR
 
 ```text
 [em andamento]  PortSwigger Web Security Academy (labs)
-[em andamento]  Pacific Security (módulos)
 [em andamento]  Detecção e resposta com Wazuh
 [em andamento]  DevOps na Aponti: Vagrant, Jenkins, Ansible, Terraform, GitHub Actions
 [concluído]     Curso de pentest da Tempest
@@ -93,7 +92,7 @@ flowchart LR
 linguagens   C · Python · JavaScript · Shell
 segurança    Wazuh · Semgrep · OWASP ZAP · secure coding · validação de entrada · criptografia clássica · hardening
 devops       Terraform · Ansible · Vagrant · Jenkins · GitHub Actions · Git
-cloud        AWS · GCP (estudo, via Terraform)
+cloud        AWS · GCP (só exercícios com Terraform)
 ```
 
 <picture>
@@ -118,8 +117,8 @@ I'm looking for an internship in cybersecurity, infrastructure or DevSecOps, in 
 
 **Homelab (in progress).** My desktop runs Wazuh as the server (SIEM) and my laptop is the attacking machine. I attack the target, analyze the alerts, write detection rules and containment actions, then attack again to check they work. There's no repository for it yet.
 
-**Projects.** A group CI/CD lab where I built the security pipeline with SAST (Semgrep) and DAST (OWASP ZAP), plus the Jenkins deploy to a lab VM ([Vagrant-Jenkins](https://github.com/Fililpe/Vagrant-Jenkins)), a group guide to Ansible where I wrote the Playbooks section ([grupo4-ansible-guia](https://github.com/Fililpe/grupo4-ansible-guia)), Terraform exercises for AWS and GCP, with no real resources created ([Terraform](https://github.com/Fililpe/Terraform)), a Python library of classical ciphers with cryptanalysis ([cifrario](https://github.com/Fililpe/cifrario)) and a C command line tool for input sanitization and masking sensitive data ([safe-console-c](https://github.com/Fililpe/safe-console-c)).
+**Projects.** A group CI/CD lab where I built the security pipeline with SAST (Semgrep) and DAST (OWASP ZAP), plus the Jenkins deploy to a lab VM ([Vagrant-Jenkins](https://github.com/Fililpe/Vagrant-Jenkins)), a group guide to Ansible where I wrote the Playbooks section ([grupo4-ansible-guia](https://github.com/Fililpe/grupo4-ansible-guia)), basic Terraform course exercises, with one S3 bucket created on AWS and a GCP bucket in code only ([Terraform](https://github.com/Fililpe/Terraform)), a Python library of classical ciphers with cryptanalysis ([cifrario](https://github.com/Fililpe/cifrario)) and a C command line tool for input sanitization and masking sensitive data ([safe-console-c](https://github.com/Fililpe/safe-console-c)).
 
-**Currently studying.** PortSwigger Web Security Academy labs, Pacific Security modules, detection and response with Wazuh, and DevOps (Vagrant, Jenkins, Ansible, Terraform, GitHub Actions) through Aponti's course.
+**Currently studying.** PortSwigger Web Security Academy labs, detection and response with Wazuh, and DevOps (Vagrant, Jenkins, Ansible, Terraform, GitHub Actions) through Aponti's course.
 
 </details>

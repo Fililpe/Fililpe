@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="128" viewBox="0 0 420 128" role="img" aria-label="Terraform: Estudo de infraestrutura como código para AWS e GCP, sem recursos criados.">
-<title>Terraform: Estudo de infraestrutura como código para AWS e GCP, sem recursos criados.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="128" viewBox="0 0 420 128" role="img" aria-label="Terraform: Exercícios de curso: um bucket S3 criado na AWS e um bucket no GCP só em código.">
+<title>Terraform: Exercícios de curso: um bucket S3 criado na AWS e um bucket no GCP só em código.</title>
 <style>
 
 text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
@@ -18,7 +18,7 @@ text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation M
 <text x="38" y="34" class="nome">Terraform</text>
 <circle cx="364.4" cy="29.5" r="5" fill="#844FBA"/>
 <text x="400" y="34" text-anchor="end" class="lang">HCL</text>
-<text x="20" y="64" class="desc">Estudo de infraestrutura como código para</text>
-<text x="20" y="83" class="desc">AWS e GCP, sem recursos criados.</text>
+<text x="20" y="64" class="desc">Exercícios de curso: um bucket S3 criado na</text>
+<text x="20" y="83" class="desc">AWS e um bucket no GCP só em código.</text>
 <text x="20" y="110" class="tags"># terraform · aws · gcp</text>
 </svg>

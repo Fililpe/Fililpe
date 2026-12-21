@@ -28,7 +28,7 @@ PROJETOS = [
      ["Guia de Ansible feito em grupo. Escrevi a", "seção de Playbooks."],
      "playbooks · nginx · grupo"),
     ("Terraform", "HCL", "#844FBA",
-     ["Estudo de infraestrutura como código para", "AWS e GCP, sem recursos criados."],
+     ["Exercícios de curso: um bucket S3 criado na", "AWS e um bucket no GCP só em código."],
      "terraform · aws · gcp"),
     ("cifrario", "Python", "#3572A5",
      ["Cifras clássicas com quebra de César por", "força bruta e análise de frequência."],
