@@ -12,6 +12,8 @@ Oi, eu sou o Filipe. Estudo Cibersegurança na CESAR School, em Recife, e faço 
 
 Gosto de entender como as coisas quebram e de automatizar a infraestrutura que roda elas. Já fiz o curso de pentest da Tempest e hoje divido meu tempo entre segurança de aplicações, detecção com Wazuh e DevOps.
 
+Procuro estágio em cibersegurança, infra ou DevSecOps, em Recife ou remoto.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/secao-lab-dark.svg">
   <img src="assets/secao-lab-light.svg" alt="~/homelab" width="100%">
@@ -37,35 +39,25 @@ flowchart LR
 </picture>
 
 <p align="center">
-<a href="https://github.com/Fililpe/safe-console-c"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-safe-console-c-dark.svg">
-  <img src="assets/card-safe-console-c-light.svg" alt="safe-console-c: sanitização de entrada e cifras em C" width="49%">
-</picture></a>
-<a href="https://github.com/Fililpe/cifrario"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-cifrario-dark.svg">
-  <img src="assets/card-cifrario-light.svg" alt="cifrario: cifras clássicas e criptoanálise em Python" width="49%">
-</picture></a>
-</p>
-
-<p align="center">
-<a href="https://github.com/Fililpe/grupo4-ansible-guia"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-grupo4-ansible-guia-dark.svg">
-  <img src="assets/card-grupo4-ansible-guia-light.svg" alt="grupo4-ansible-guia: guia de Ansible com Vault e hardening" width="49%">
-</picture></a>
 <a href="https://github.com/Fililpe/Vagrant-Jenkins"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-Vagrant-Jenkins-dark.svg">
-  <img src="assets/card-Vagrant-Jenkins-light.svg" alt="Vagrant-Jenkins: lab de CI/CD com duas VMs" width="49%">
+  <img src="assets/card-Vagrant-Jenkins-light.svg" alt="Vagrant-Jenkins: pipeline com SAST (Semgrep), DAST (OWASP ZAP) e deploy via Jenkins em VM de lab" width="400">
 </picture></a>
-</p>
-
-<p align="center">
-<a href="https://github.com/Fililpe/pipeline-jenkins-nodejs"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-pipeline-jenkins-nodejs-dark.svg">
-  <img src="assets/card-pipeline-jenkins-nodejs-light.svg" alt="pipeline-jenkins-nodejs: pipeline com Jenkins e GitHub Actions" width="49%">
+<a href="https://github.com/Fililpe/grupo4-ansible-guia"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-grupo4-ansible-guia-dark.svg">
+  <img src="assets/card-grupo4-ansible-guia-light.svg" alt="grupo4-ansible-guia: guia de Ansible em grupo, escrevi a seção de Playbooks" width="400">
 </picture></a>
 <a href="https://github.com/Fililpe/Terraform"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-Terraform-dark.svg">
-  <img src="assets/card-Terraform-light.svg" alt="Terraform: infraestrutura como código na AWS e no GCP" width="49%">
+  <img src="assets/card-Terraform-light.svg" alt="Terraform: estudo de infraestrutura como código para AWS e GCP" width="400">
+</picture></a>
+<a href="https://github.com/Fililpe/cifrario"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-cifrario-dark.svg">
+  <img src="assets/card-cifrario-light.svg" alt="cifrario: cifras clássicas e criptoanálise em Python" width="400">
+</picture></a>
+<a href="https://github.com/Fililpe/safe-console-c"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-safe-console-c-dark.svg">
+  <img src="assets/card-safe-console-c-light.svg" alt="safe-console-c: sanitização de entrada e cifras em C" width="400">
 </picture></a>
 </p>
 
@@ -99,9 +91,9 @@ flowchart LR
 
 ```text
 linguagens   C · Python · JavaScript · Shell
-segurança    Wazuh · secure coding · validação de entrada · criptografia clássica · hardening
+segurança    Wazuh · Semgrep · OWASP ZAP · secure coding · validação de entrada · criptografia clássica · hardening
 devops       Terraform · Ansible · Vagrant · Jenkins · GitHub Actions · Git
-cloud        AWS · GCP
+cloud        AWS · GCP (estudo, via Terraform)
 ```
 
 <picture>
@@ -122,9 +114,11 @@ Hi, I'm Filipe. I study Cybersecurity at CESAR School in Recife, Brazil, and I'm
 
 I like understanding how things break and automating the infrastructure that runs them. I've completed Tempest's pentest course, and right now I split my time between application security, detection with Wazuh and DevOps.
 
+I'm looking for an internship in cybersecurity, infrastructure or DevSecOps, in Recife or remote.
+
 **Homelab (in progress).** My desktop runs Wazuh as the server (SIEM) and my laptop is the attacking machine. I attack the target, analyze the alerts, write detection rules and containment actions, then attack again to check they work. There's no repository for it yet.
 
-**Projects.** A C command line tool for input sanitization and masking sensitive data ([safe-console-c](https://github.com/Fililpe/safe-console-c)), a Python library of classical ciphers with cryptanalysis ([cifrario](https://github.com/Fililpe/cifrario)), a group guide to Ansible covering Vault and SSH hardening ([grupo4-ansible-guia](https://github.com/Fililpe/grupo4-ansible-guia)), CI/CD labs with Vagrant, Jenkins and GitHub Actions ([Vagrant-Jenkins](https://github.com/Fililpe/Vagrant-Jenkins), [pipeline-jenkins-nodejs](https://github.com/Fililpe/pipeline-jenkins-nodejs)) and Terraform on AWS and GCP ([Terraform](https://github.com/Fililpe/Terraform)).
+**Projects.** A group CI/CD lab where I built the security pipeline with SAST (Semgrep) and DAST (OWASP ZAP), plus the Jenkins deploy to a lab VM ([Vagrant-Jenkins](https://github.com/Fililpe/Vagrant-Jenkins)), a group guide to Ansible where I wrote the Playbooks section ([grupo4-ansible-guia](https://github.com/Fililpe/grupo4-ansible-guia)), Terraform exercises for AWS and GCP, with no real resources created ([Terraform](https://github.com/Fililpe/Terraform)), a Python library of classical ciphers with cryptanalysis ([cifrario](https://github.com/Fililpe/cifrario)) and a C command line tool for input sanitization and masking sensitive data ([safe-console-c](https://github.com/Fililpe/safe-console-c)).
 
 **Currently studying.** PortSwigger Web Security Academy labs, Pacific Security modules, detection and response with Wazuh, and DevOps (Vagrant, Jenkins, Ansible, Terraform, GitHub Actions) through Aponti's course.
 

@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="128" viewBox="0 0 420 128" role="img" aria-label="grupo4-ansible-guia: Guia de Ansible feito em grupo: playbooks, roles, Vault e hardening de SSH.">
-<title>grupo4-ansible-guia: Guia de Ansible feito em grupo: playbooks, roles, Vault e hardening de SSH.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="128" viewBox="0 0 420 128" role="img" aria-label="grupo4-ansible-guia: Guia de Ansible feito em grupo. Escrevi a seção de Playbooks.">
+<title>grupo4-ansible-guia: Guia de Ansible feito em grupo. Escrevi a seção de Playbooks.</title>
 <style>
 
 text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
@@ -18,7 +18,7 @@ text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation M
 <text x="38" y="34" class="nome">grupo4-ansible-guia</text>
 <circle cx="335.6" cy="29.5" r="5" fill="#EE0000"/>
 <text x="400" y="34" text-anchor="end" class="lang">Ansible</text>
-<text x="20" y="64" class="desc">Guia de Ansible feito em grupo: playbooks,</text>
-<text x="20" y="83" class="desc">roles, Vault e hardening de SSH.</text>
-<text x="20" y="110" class="tags"># playbooks · vault · jinja2</text>
+<text x="20" y="64" class="desc">Guia de Ansible feito em grupo. Escrevi a</text>
+<text x="20" y="83" class="desc">seção de Playbooks.</text>
+<text x="20" y="110" class="tags"># playbooks · nginx · grupo</text>
 </svg>

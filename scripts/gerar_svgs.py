@@ -21,24 +21,21 @@ TEMAS = {
 }
 
 PROJETOS = [
-    ("safe-console-c", "C", "#555555",
-     ["Sanitização de entrada, mascaramento de", "dados sensíveis e cifras César/XOR."],
-     "fgets · validação de senha · xor"),
+    ("Vagrant-Jenkins", "Shell", "#89e051",
+     ["Pipeline com SAST (Semgrep), DAST (OWASP", "ZAP) e deploy via Jenkins em VM de lab."],
+     "devsecops · semgrep · zap · jenkins"),
+    ("grupo4-ansible-guia", "Ansible", "#EE0000",
+     ["Guia de Ansible feito em grupo. Escrevi a", "seção de Playbooks."],
+     "playbooks · nginx · grupo"),
+    ("Terraform", "HCL", "#844FBA",
+     ["Estudo de infraestrutura como código para", "AWS e GCP, sem recursos criados."],
+     "terraform · aws · gcp"),
     ("cifrario", "Python", "#3572A5",
      ["Cifras clássicas com quebra de César por", "força bruta e análise de frequência."],
      "césar · vigenère · atbash"),
-    ("grupo4-ansible-guia", "Ansible", "#EE0000",
-     ["Guia de Ansible feito em grupo: playbooks,", "roles, Vault e hardening de SSH."],
-     "playbooks · vault · jinja2"),
-    ("Vagrant-Jenkins", "Shell", "#89e051",
-     ["Lab com duas VMs (Jenkins e produção) e", "pipeline CI/CD para uma API Node.js."],
-     "vagrant · jenkins · node"),
-    ("pipeline-jenkins-nodejs", "Jenkins", "#D24939",
-     ["Pipeline com Jenkinsfile e GitHub Actions,", "com build e testes em Jest."],
-     "ci/cd · actions · jest"),
-    ("Terraform", "HCL", "#844FBA",
-     ["Infraestrutura como código: buckets na", "AWS (S3) e no GCP, com outputs."],
-     "terraform · aws · gcp"),
+    ("safe-console-c", "C", "#555555",
+     ["Sanitização de entrada, mascaramento de", "dados sensíveis e cifras César/XOR."],
+     "fgets · validação de senha · xor"),
 ]
 
 SECOES = {
